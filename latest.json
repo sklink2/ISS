@@ -4,12 +4,12 @@
   "source_time_utc": "2026-11-29T14:58:06+00:00",
   "source_times_gmt": {
     "urine": "333/14:58:6",
-    "waste": "333/15:0:7",
-    "clean": "333/14:59:57"
+    "waste": "333/15:4:59",
+    "clean": "333/15:4:29"
   },
   "urine": 26.0,
-  "waste": 44.53,
-  "clean": 50.85,
-  "captured_at_utc": "2026-11-29T15:00:10.126309+00:00",
-  "telemetry_age_seconds": 124
+  "waste": 44.59,
+  "clean": 50.86,
+  "captured_at_utc": "2026-11-29T15:05:10.871565+00:00",
+  "telemetry_age_seconds": 425
 }
