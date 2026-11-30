@@ -4849,5 +4849,38 @@
       "country_name": "Algeria",
       "country_topic": "country_DZA"
     }
+  },
+  {
+    "captured_at_utc": "2026-11-30T10:35:10.971005+00:00",
+    "source_time_gmt": "334/10:32:46",
+    "source_time_utc": "2026-11-30T10:32:46+00:00",
+    "telemetry_age_seconds": 145,
+    "sample_gap_seconds": 594,
+    "location_uncertain": false,
+    "previous_urine": 62.0,
+    "current_urine": 65.0,
+    "change_amount": 3.0,
+    "iss_location": {
+      "latitude": 48.716295147939,
+      "longitude": 33.54941603985,
+      "timestamp": 1796034766,
+      "requested_timestamp": 1796034766,
+      "requested_time_utc": "2026-11-30T10:32:46+00:00",
+      "position_time_utc": "2026-11-30T10:32:46+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 418.06648903698,
+      "velocity": 27609.249846909,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Ukraine",
+      "region": "Country",
+      "country_id": "UKR",
+      "country_name": "Ukraine",
+      "country_topic": "country_UKR"
+    }
   }
 ]
