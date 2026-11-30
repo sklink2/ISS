@@ -4981,5 +4981,38 @@
       "country_name": "China",
       "country_topic": "country_CHN"
     }
+  },
+  {
+    "captured_at_utc": "2026-11-30T13:00:11.216045+00:00",
+    "source_time_gmt": "334/12:59:52",
+    "source_time_utc": "2026-11-30T12:59:52+00:00",
+    "telemetry_age_seconds": 19,
+    "sample_gap_seconds": 432,
+    "location_uncertain": false,
+    "previous_urine": 57.0,
+    "current_urine": 58.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": -49.915341019432,
+      "longitude": -136.86268085199,
+      "timestamp": 1796043592,
+      "requested_timestamp": 1796043592,
+      "requested_time_utc": "2026-11-30T12:59:52+00:00",
+      "position_time_utc": "2026-11-30T12:59:52+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 439.44062600008,
+      "velocity": 27523.502888343,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Pacific Ocean",
+      "region": "Pacific Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
