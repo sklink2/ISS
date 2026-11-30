@@ -5,21 +5,6 @@
     "source_time_utc": "2026-11-23T18:15:11+00:00",
     "source_times_gmt": {
       "urine": "327/18:15:11",
-      "waste": "327/18:34:59",
-      "clean": "327/18:34:49"
-    },
-    "urine": 9.0,
-    "waste": 63.59,
-    "clean": 79.65,
-    "captured_at_utc": "2026-11-23T18:35:10.476963+00:00",
-    "telemetry_age_seconds": 1199
-  },
-  {
-    "time": "327/18:15:11",
-    "source_time_gmt": "327/18:15:11",
-    "source_time_utc": "2026-11-23T18:15:11+00:00",
-    "source_times_gmt": {
-      "urine": "327/18:15:11",
       "waste": "327/18:40:9",
       "clean": "327/18:39:59"
     },
@@ -26368,5 +26353,20 @@
     "clean": 74.87,
     "captured_at_utc": "2026-11-30T18:30:10.656937+00:00",
     "telemetry_age_seconds": 215
+  },
+  {
+    "time": "334/18:31:33",
+    "source_time_gmt": "334/18:31:33",
+    "source_time_utc": "2026-11-30T18:31:33+00:00",
+    "source_times_gmt": {
+      "urine": "334/18:31:33",
+      "waste": "334/18:34:47",
+      "clean": "334/18:34:57"
+    },
+    "urine": 16.0,
+    "waste": 28.83,
+    "clean": 75.64,
+    "captured_at_utc": "2026-11-30T18:35:10.385847+00:00",
+    "telemetry_age_seconds": 217
   }
 ]
