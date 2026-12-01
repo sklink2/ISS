@@ -5410,5 +5410,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-01T17:25:11.055912+00:00",
+    "source_time_gmt": "335/17:23:57",
+    "source_time_utc": "2026-12-01T17:23:57+00:00",
+    "telemetry_age_seconds": 74,
+    "sample_gap_seconds": 234,
+    "location_uncertain": false,
+    "previous_urine": 67.0,
+    "current_urine": 68.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": 36.707734304273,
+      "longitude": -104.66144410772,
+      "timestamp": 1796145837,
+      "requested_timestamp": 1796145837,
+      "requested_time_utc": "2026-12-01T17:23:57+00:00",
+      "position_time_utc": "2026-12-01T17:23:57+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 416.34734591866,
+      "velocity": 27606.34441894,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "United States of America",
+      "region": "Country",
+      "country_id": "USA",
+      "country_name": "United States of America",
+      "country_topic": "country_USA"
+    }
   }
 ]
