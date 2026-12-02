@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-25T21:30:10.393293+00:00",
-    "source_time_gmt": "329/21:27:39",
-    "source_time_utc": "2026-11-25T21:27:39+00:00",
-    "telemetry_age_seconds": 151,
-    "sample_gap_seconds": 882,
-    "location_uncertain": false,
-    "previous_urine": 48.0,
-    "current_urine": 51.0,
-    "change_amount": 3.0,
-    "iss_location": {
-      "latitude": -50.675317620364,
-      "longitude": 87.044837627473,
-      "timestamp": 1795642059,
-      "requested_timestamp": 1795642059,
-      "requested_time_utc": "2026-11-25T21:27:39+00:00",
-      "position_time_utc": "2026-11-25T21:27:39+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 440.16980360084,
-      "velocity": 27521.607048596,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Indian Ocean",
-      "region": "Indian Ocean",
-      "country_id": "",
-      "country_name": "",
-      "country_topic": ""
-    }
-  },
-  {
     "captured_at_utc": "2026-11-25T23:40:10.334084+00:00",
     "source_time_gmt": "329/23:38:55",
     "source_time_utc": "2026-11-25T23:38:55+00:00",
@@ -5145,6 +5112,39 @@
       "country_id": "",
       "country_name": "",
       "country_topic": ""
+    }
+  },
+  {
+    "captured_at_utc": "2026-12-02T21:30:10.801554+00:00",
+    "source_time_gmt": "336/21:27:29",
+    "source_time_utc": "2026-12-02T21:27:29+00:00",
+    "telemetry_age_seconds": 162,
+    "sample_gap_seconds": 374,
+    "location_uncertain": false,
+    "previous_urine": 17.0,
+    "current_urine": 20.0,
+    "change_amount": 3.0,
+    "iss_location": {
+      "latitude": 51.361914460137,
+      "longitude": -108.4570122552,
+      "timestamp": 1796246849,
+      "requested_timestamp": 1796246849,
+      "requested_time_utc": "2026-12-02T21:27:29+00:00",
+      "position_time_utc": "2026-12-02T21:27:29+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 418.60548575526,
+      "velocity": 27609.039931554,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Canada",
+      "region": "Country",
+      "country_id": "CAN",
+      "country_name": "Canada",
+      "country_topic": "country_CAN"
     }
   }
 ]
