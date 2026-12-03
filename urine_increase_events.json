@@ -5575,5 +5575,38 @@
       "country_name": "Algeria",
       "country_topic": "country_DZA"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-03T17:55:10.619360+00:00",
+    "source_time_gmt": "337/17:55:5",
+    "source_time_utc": "2026-12-03T17:55:05+00:00",
+    "telemetry_age_seconds": 6,
+    "sample_gap_seconds": 335,
+    "location_uncertain": false,
+    "previous_urine": 14.0,
+    "current_urine": 53.0,
+    "change_amount": 39.0,
+    "iss_location": {
+      "latitude": 3.4943328811401,
+      "longitude": 16.849447129336,
+      "timestamp": 1796320505,
+      "requested_timestamp": 1796320505,
+      "requested_time_utc": "2026-12-03T17:55:05+00:00",
+      "position_time_utc": "2026-12-03T17:55:05+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 417.34674443507,
+      "velocity": 27585.392282507,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Central African Republic",
+      "region": "Country",
+      "country_id": "CAF",
+      "country_name": "Central African Republic",
+      "country_topic": "country_CAF"
+    }
   }
 ]
