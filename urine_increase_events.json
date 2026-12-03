@@ -5608,5 +5608,38 @@
       "country_name": "Central African Republic",
       "country_topic": "country_CAF"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-03T18:00:10.932872+00:00",
+    "source_time_gmt": "337/18:0:5",
+    "source_time_utc": "2026-12-03T18:00:05+00:00",
+    "telemetry_age_seconds": 6,
+    "sample_gap_seconds": 300,
+    "location_uncertain": false,
+    "previous_urine": 53.0,
+    "current_urine": 54.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": -11.738018133603,
+      "longitude": 27.749503575977,
+      "timestamp": 1796320805,
+      "requested_timestamp": 1796320805,
+      "requested_time_utc": "2026-12-03T18:00:05+00:00",
+      "position_time_utc": "2026-12-03T18:00:05+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 421.68738921185,
+      "velocity": 27569.55057748,
+      "visibility": "eclipsed",
+      "units": "kilometers",
+      "area": "Democratic Republic of the Congo",
+      "region": "Country",
+      "country_id": "COD",
+      "country_name": "Democratic Republic of the Congo",
+      "country_topic": "country_COD"
+    }
   }
 ]
