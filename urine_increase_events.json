@@ -5443,5 +5443,38 @@
       "country_name": "Spain",
       "country_topic": "country_ESP"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-03T16:40:11.691263+00:00",
+    "source_time_gmt": "337/16:38:15",
+    "source_time_utc": "2026-12-03T16:38:15+00:00",
+    "telemetry_age_seconds": 117,
+    "sample_gap_seconds": 1789,
+    "location_uncertain": true,
+    "previous_urine": 36.0,
+    "current_urine": 39.0,
+    "change_amount": 3.0,
+    "iss_location": {
+      "latitude": -41.627867619069,
+      "longitude": 83.532422037532,
+      "timestamp": 1796315895,
+      "requested_timestamp": 1796315895,
+      "requested_time_utc": "2026-12-03T16:38:15+00:00",
+      "position_time_utc": "2026-12-03T16:38:15+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 435.42307933174,
+      "velocity": 27532.728163947,
+      "visibility": "eclipsed",
+      "units": "kilometers",
+      "area": "Indian Ocean",
+      "region": "Indian Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
