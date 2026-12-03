@@ -5542,5 +5542,38 @@
       "country_name": "Morocco",
       "country_topic": "country_MAR"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-03T17:50:10.308992+00:00",
+    "source_time_gmt": "337/17:49:30",
+    "source_time_utc": "2026-12-03T17:49:30+00:00",
+    "telemetry_age_seconds": 40,
+    "sample_gap_seconds": 265,
+    "location_uncertain": false,
+    "previous_urine": 5.0,
+    "current_urine": 14.0,
+    "change_amount": 9.0,
+    "iss_location": {
+      "latitude": 20.288376351462,
+      "longitude": 4.1032006722702,
+      "timestamp": 1796320170,
+      "requested_timestamp": 1796320170,
+      "requested_time_utc": "2026-12-03T17:49:30+00:00",
+      "position_time_utc": "2026-12-03T17:49:30+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 415.51695288626,
+      "velocity": 27598.324023565,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Algeria",
+      "region": "Country",
+      "country_id": "DZA",
+      "country_name": "Algeria",
+      "country_topic": "country_DZA"
+    }
   }
 ]
