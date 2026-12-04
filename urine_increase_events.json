@@ -5542,5 +5542,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-04T19:35:10.748293+00:00",
+    "source_time_gmt": "338/19:32:32",
+    "source_time_utc": "2026-12-04T19:32:32+00:00",
+    "telemetry_age_seconds": 159,
+    "sample_gap_seconds": 134,
+    "location_uncertain": false,
+    "previous_urine": 28.0,
+    "current_urine": 29.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": 12.27362167545,
+      "longitude": 178.76460939005,
+      "timestamp": 1796412752,
+      "requested_timestamp": 1796412752,
+      "requested_time_utc": "2026-12-04T19:32:32+00:00",
+      "position_time_utc": "2026-12-04T19:32:32+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 416.69592814063,
+      "velocity": 27589.918250419,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Pacific Ocean",
+      "region": "Pacific Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
