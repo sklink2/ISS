@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-27T17:45:10.518899+00:00",
-    "source_time_gmt": "331/17:43:14",
-    "source_time_utc": "2026-11-27T17:43:14+00:00",
-    "telemetry_age_seconds": 117,
-    "sample_gap_seconds": 191,
-    "location_uncertain": false,
-    "previous_urine": 24.0,
-    "current_urine": 26.0,
-    "change_amount": 2.0,
-    "iss_location": {
-      "latitude": 45.617581173662,
-      "longitude": 4.6900843311173,
-      "timestamp": 1795801394,
-      "requested_timestamp": 1795801394,
-      "requested_time_utc": "2026-11-27T17:43:14+00:00",
-      "position_time_utc": "2026-11-27T17:43:14+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 418.70185385336,
-      "velocity": 27604.198632097,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "France",
-      "region": "Country",
-      "country_id": "FRA",
-      "country_name": "France",
-      "country_topic": "country_FRA"
-    }
-  },
-  {
     "captured_at_utc": "2026-11-27T17:55:11.088042+00:00",
     "source_time_gmt": "331/17:54:13",
     "source_time_utc": "2026-11-27T17:54:13+00:00",
