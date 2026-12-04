@@ -5707,5 +5707,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-04T08:50:10.240241+00:00",
+    "source_time_gmt": "338/8:49:23",
+    "source_time_utc": "2026-12-04T08:49:23+00:00",
+    "telemetry_age_seconds": 47,
+    "sample_gap_seconds": 3888,
+    "location_uncertain": true,
+    "previous_urine": 42.0,
+    "current_urine": 44.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": 32.001010344407,
+      "longitude": 1.8110366883375,
+      "timestamp": 1796374163,
+      "requested_timestamp": 1796374163,
+      "requested_time_utc": "2026-12-04T08:49:23+00:00",
+      "position_time_utc": "2026-12-04T08:49:23+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 416.33682589817,
+      "velocity": 27602.535249952,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Algeria",
+      "region": "Country",
+      "country_id": "DZA",
+      "country_name": "Algeria",
+      "country_topic": "country_DZA"
+    }
   }
 ]
