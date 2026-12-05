@@ -5476,5 +5476,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-05T08:20:11.082674+00:00",
+    "source_time_gmt": "339/8:20:4",
+    "source_time_utc": "2026-12-05T08:20:04+00:00",
+    "telemetry_age_seconds": 7,
+    "sample_gap_seconds": 9248,
+    "location_uncertain": true,
+    "previous_urine": 14.0,
+    "current_urine": 17.0,
+    "change_amount": 3.0,
+    "iss_location": {
+      "latitude": 47.006191961286,
+      "longitude": 96.238336101783,
+      "timestamp": 1796458804,
+      "requested_timestamp": 1796458804,
+      "requested_time_utc": "2026-12-05T08:20:04+00:00",
+      "position_time_utc": "2026-12-05T08:20:04+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 417.6603004798,
+      "velocity": 27609.100856143,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Mongolia",
+      "region": "Country",
+      "country_id": "MNG",
+      "country_name": "Mongolia",
+      "country_topic": "country_MNG"
+    }
   }
 ]
