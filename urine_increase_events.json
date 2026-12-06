@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-29T17:50:10.565065+00:00",
-    "source_time_gmt": "333/17:48:50",
-    "source_time_utc": "2026-11-29T17:48:50+00:00",
-    "telemetry_age_seconds": 81,
-    "sample_gap_seconds": 397,
-    "location_uncertain": false,
-    "previous_urine": 35.0,
-    "current_urine": 38.0,
-    "change_amount": 3.0,
-    "iss_location": {
-      "latitude": 29.573599898303,
-      "longitude": 18.41089198691,
-      "timestamp": 1795974530,
-      "requested_timestamp": 1795974530,
-      "requested_time_utc": "2026-11-29T17:48:50+00:00",
-      "position_time_utc": "2026-11-29T17:48:50+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 416.86110387972,
-      "velocity": 27598.979531129,
-      "visibility": "eclipsed",
-      "units": "kilometers",
-      "area": "Libya",
-      "region": "Country",
-      "country_id": "LBY",
-      "country_name": "Libya",
-      "country_topic": "country_LBY"
-    }
-  },
-  {
     "captured_at_utc": "2026-11-29T20:05:10.968617+00:00",
     "source_time_gmt": "333/20:1:7",
     "source_time_utc": "2026-11-29T20:01:07+00:00",
