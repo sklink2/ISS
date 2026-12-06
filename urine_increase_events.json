@@ -5509,5 +5509,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-06T09:00:11.153183+00:00",
+    "source_time_gmt": "340/8:55:47",
+    "source_time_utc": "2026-12-06T08:55:47+00:00",
+    "telemetry_age_seconds": 264,
+    "sample_gap_seconds": 3705,
+    "location_uncertain": true,
+    "previous_urine": 9.0,
+    "current_urine": 11.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": 48.590911359048,
+      "longitude": 22.06079522104,
+      "timestamp": 1796547347,
+      "requested_timestamp": 1796547347,
+      "requested_time_utc": "2026-12-06T08:55:47+00:00",
+      "position_time_utc": "2026-12-06T08:55:47+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 418.39514315987,
+      "velocity": 27607.296767845,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Slovakia",
+      "region": "Country",
+      "country_id": "SVK",
+      "country_name": "Slovakia",
+      "country_topic": "country_SVK"
+    }
   }
 ]
