@@ -5575,5 +5575,38 @@
       "country_name": "Nepal",
       "country_topic": "country_NPL"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-06T11:00:10.638639+00:00",
+    "source_time_gmt": "340/10:56:31",
+    "source_time_utc": "2026-12-06T10:56:31+00:00",
+    "telemetry_age_seconds": 220,
+    "sample_gap_seconds": 550,
+    "location_uncertain": false,
+    "previous_urine": 18.0,
+    "current_urine": 19.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": -0.72773286381802,
+      "longitude": 108.73047775529,
+      "timestamp": 1796554591,
+      "requested_timestamp": 1796554591,
+      "requested_time_utc": "2026-12-06T10:56:31+00:00",
+      "position_time_utc": "2026-12-06T10:56:31+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 417.41519984962,
+      "velocity": 27584.676443398,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Indian Ocean",
+      "region": "Indian Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
