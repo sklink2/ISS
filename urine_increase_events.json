@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-29T08:20:10.834144+00:00",
-    "source_time_gmt": "333/8:16:24",
-    "source_time_utc": "2026-11-29T08:16:24+00:00",
-    "telemetry_age_seconds": 227,
-    "sample_gap_seconds": 512,
-    "location_uncertain": false,
-    "previous_urine": 13.0,
-    "current_urine": 14.0,
-    "change_amount": 1.0,
-    "iss_location": {
-      "latitude": 51.070500569801,
-      "longitude": 87.493852334017,
-      "timestamp": 1795940184,
-      "requested_timestamp": 1795940184,
-      "requested_time_utc": "2026-11-29T08:16:24+00:00",
-      "position_time_utc": "2026-11-29T08:16:24+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 418.60078507611,
-      "velocity": 27609.050974149,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Russia",
-      "region": "Country",
-      "country_id": "RUS",
-      "country_name": "Russia",
-      "country_topic": "country_RUS"
-    }
-  },
-  {
     "captured_at_utc": "2026-11-29T10:25:10.858771+00:00",
     "source_time_gmt": "333/10:24:10",
     "source_time_utc": "2026-11-29T10:24:10+00:00",
