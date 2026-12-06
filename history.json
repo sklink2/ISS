@@ -1,20 +1,5 @@
 [
   {
-    "time": "333/2:24:24",
-    "source_time_gmt": "333/2:24:24",
-    "source_time_utc": "2026-11-29T02:24:24+00:00",
-    "source_times_gmt": {
-      "urine": "333/2:24:24",
-      "waste": "333/2:24:59",
-      "clean": "333/2:24:39"
-    },
-    "urine": 20.0,
-    "waste": 31.5,
-    "clean": 61.57,
-    "captured_at_utc": "2026-11-29T02:25:10.293941+00:00",
-    "telemetry_age_seconds": 46
-  },
-  {
     "time": "333/2:25:57",
     "source_time_gmt": "333/2:25:57",
     "source_time_utc": "2026-11-29T02:25:57+00:00",
