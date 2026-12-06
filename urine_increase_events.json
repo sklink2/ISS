@@ -5575,5 +5575,38 @@
       "country_name": "United States of America",
       "country_topic": "country_USA"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-06T22:35:09.953281+00:00",
+    "source_time_gmt": "340/22:32:36",
+    "source_time_utc": "2026-12-06T22:32:36+00:00",
+    "telemetry_age_seconds": 154,
+    "sample_gap_seconds": 3468,
+    "location_uncertain": true,
+    "previous_urine": 42.0,
+    "current_urine": 44.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": -0.60025026949205,
+      "longitude": 110.79210603225,
+      "timestamp": 1796596356,
+      "requested_timestamp": 1796596356,
+      "requested_time_utc": "2026-12-06T22:32:36+00:00",
+      "position_time_utc": "2026-12-06T22:32:36+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 419.40790266263,
+      "velocity": 27576.537697113,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Indonesia",
+      "region": "Country",
+      "country_id": "IDN",
+      "country_name": "Indonesia",
+      "country_topic": "country_IDN"
+    }
   }
 ]
