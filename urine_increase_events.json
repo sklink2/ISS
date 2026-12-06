@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-29T23:40:09.870859+00:00",
-    "source_time_gmt": "333/23:38:57",
-    "source_time_utc": "2026-11-29T23:38:57+00:00",
-    "telemetry_age_seconds": 73,
-    "sample_gap_seconds": 320,
-    "location_uncertain": false,
-    "previous_urine": 49.0,
-    "current_urine": 50.0,
-    "change_amount": 1.0,
-    "iss_location": {
-      "latitude": 41.988217736475,
-      "longitude": -178.90653535673,
-      "timestamp": 1795995537,
-      "requested_timestamp": 1795995537,
-      "requested_time_utc": "2026-11-29T23:38:57+00:00",
-      "position_time_utc": "2026-11-29T23:38:57+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 416.86219045153,
-      "velocity": 27608.606498156,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Pacific Ocean",
-      "region": "Pacific Ocean",
-      "country_id": "",
-      "country_name": "",
-      "country_topic": ""
-    }
-  },
-  {
     "captured_at_utc": "2026-11-30T05:20:10.375357+00:00",
     "source_time_gmt": "334/5:18:23",
     "source_time_utc": "2026-11-30T05:18:23+00:00",
@@ -5574,6 +5541,39 @@
       "country_id": "IDN",
       "country_name": "Indonesia",
       "country_topic": "country_IDN"
+    }
+  },
+  {
+    "captured_at_utc": "2026-12-06T23:40:11.475411+00:00",
+    "source_time_gmt": "340/23:35:20",
+    "source_time_utc": "2026-12-06T23:35:20+00:00",
+    "telemetry_age_seconds": 291,
+    "sample_gap_seconds": 3764,
+    "location_uncertain": true,
+    "previous_urine": 44.0,
+    "current_urine": 45.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": -44.345601598118,
+      "longitude": -34.363597126834,
+      "timestamp": 1796600120,
+      "requested_timestamp": 1796600120,
+      "requested_time_utc": "2026-12-06T23:35:20+00:00",
+      "position_time_utc": "2026-12-06T23:35:20+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 436.01587507697,
+      "velocity": 27532.228517386,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Atlantic Ocean",
+      "region": "Atlantic Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
     }
   }
 ]
