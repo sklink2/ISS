@@ -5575,5 +5575,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-06T17:10:10.490051+00:00",
+    "source_time_gmt": "340/17:6:37",
+    "source_time_utc": "2026-12-06T17:06:37+00:00",
+    "telemetry_age_seconds": 213,
+    "sample_gap_seconds": 754,
+    "location_uncertain": false,
+    "previous_urine": 29.0,
+    "current_urine": 31.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": 3.330547548085,
+      "longitude": 11.479416815806,
+      "timestamp": 1796576797,
+      "requested_timestamp": 1796576797,
+      "requested_time_utc": "2026-12-06T17:06:37+00:00",
+      "position_time_utc": "2026-12-06T17:06:37+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 416.4185168216,
+      "velocity": 27588.84727191,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Cameroon",
+      "region": "Country",
+      "country_id": "CMR",
+      "country_name": "Cameroon",
+      "country_topic": "country_CMR"
+    }
   }
 ]
