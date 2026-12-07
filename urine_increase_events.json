@@ -5641,5 +5641,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-07T12:50:11.198473+00:00",
+    "source_time_gmt": "341/12:45:39",
+    "source_time_utc": "2026-12-07T12:45:39+00:00",
+    "telemetry_age_seconds": 272,
+    "sample_gap_seconds": 2662,
+    "location_uncertain": true,
+    "previous_urine": 66.0,
+    "current_urine": 68.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": 46.17357280999,
+      "longitude": -50.404346737117,
+      "timestamp": 1796647539,
+      "requested_timestamp": 1796647539,
+      "requested_time_utc": "2026-12-07T12:45:39+00:00",
+      "position_time_utc": "2026-12-07T12:45:39+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 418.2506334775,
+      "velocity": 27605.754057471,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Atlantic Ocean",
+      "region": "Atlantic Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
