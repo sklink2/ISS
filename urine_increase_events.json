@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-30T23:05:11.298466+00:00",
-    "source_time_gmt": "334/23:3:51",
-    "source_time_utc": "2026-11-30T23:03:51+00:00",
-    "telemetry_age_seconds": 80,
-    "sample_gap_seconds": 4515,
-    "location_uncertain": true,
-    "previous_urine": 17.0,
-    "current_urine": 21.0,
-    "change_amount": 4.0,
-    "iss_location": {
-      "latitude": 49.452986722949,
-      "longitude": -108.01207299662,
-      "timestamp": 1796079831,
-      "requested_timestamp": 1796079831,
-      "requested_time_utc": "2026-11-30T23:03:51+00:00",
-      "position_time_utc": "2026-11-30T23:03:51+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 418.54007309128,
-      "velocity": 27607.898257344,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Canada",
-      "region": "Country",
-      "country_id": "CAN",
-      "country_name": "Canada",
-      "country_topic": "country_CAN"
-    }
-  },
-  {
     "captured_at_utc": "2026-12-01T00:15:10.320316+00:00",
     "source_time_gmt": "335/0:14:3",
     "source_time_utc": "2026-12-01T00:14:03+00:00",
