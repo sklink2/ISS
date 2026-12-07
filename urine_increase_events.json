@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-11-30T18:40:10.330494+00:00",
-    "source_time_gmt": "334/18:37:47",
-    "source_time_utc": "2026-11-30T18:37:47+00:00",
-    "telemetry_age_seconds": 143,
-    "sample_gap_seconds": 374,
-    "location_uncertain": false,
-    "previous_urine": 16.0,
-    "current_urine": 17.0,
-    "change_amount": 1.0,
-    "iss_location": {
-      "latitude": 20.640277828354,
-      "longitude": 9.3183805304644,
-      "timestamp": 1796063867,
-      "requested_timestamp": 1796063867,
-      "requested_time_utc": "2026-11-30T18:37:47+00:00",
-      "position_time_utc": "2026-11-30T18:37:47+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 416.44363097594,
-      "velocity": 27594.987615767,
-      "visibility": "eclipsed",
-      "units": "kilometers",
-      "area": "Niger",
-      "region": "Country",
-      "country_id": "NER",
-      "country_name": "Niger",
-      "country_topic": "country_NER"
-    }
-  },
-  {
     "captured_at_utc": "2026-11-30T19:50:10.697117+00:00",
     "source_time_gmt": "334/19:49:14",
     "source_time_utc": "2026-11-30T19:49:14+00:00",
