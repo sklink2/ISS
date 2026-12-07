@@ -5575,5 +5575,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-07T00:05:10.635846+00:00",
+    "source_time_gmt": "341/0:4:14",
+    "source_time_utc": "2026-12-07T00:04:14+00:00",
+    "telemetry_age_seconds": 57,
+    "sample_gap_seconds": 1734,
+    "location_uncertain": true,
+    "previous_urine": 45.0,
+    "current_urine": 49.0,
+    "change_amount": 4.0,
+    "iss_location": {
+      "latitude": -4.3358878720168,
+      "longitude": 84.555995484942,
+      "timestamp": 1796601854,
+      "requested_timestamp": 1796601854,
+      "requested_time_utc": "2026-12-07T00:04:14+00:00",
+      "position_time_utc": "2026-12-07T00:04:14+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 420.40504177656,
+      "velocity": 27572.748278739,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Indian Ocean",
+      "region": "Indian Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
