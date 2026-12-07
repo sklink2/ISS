@@ -5641,5 +5641,38 @@
       "country_name": "Japan",
       "country_topic": "country_JPN"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-07T07:10:10.909662+00:00",
+    "source_time_gmt": "341/7:7:55",
+    "source_time_utc": "2026-12-07T07:07:55+00:00",
+    "telemetry_age_seconds": 136,
+    "sample_gap_seconds": 388,
+    "location_uncertain": false,
+    "previous_urine": 51.0,
+    "current_urine": 55.0,
+    "change_amount": 4.0,
+    "iss_location": {
+      "latitude": -13.688791032658,
+      "longitude": 171.36530225483,
+      "timestamp": 1796627275,
+      "requested_timestamp": 1796627275,
+      "requested_time_utc": "2026-12-07T07:07:55+00:00",
+      "position_time_utc": "2026-12-07T07:07:55+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 421.20487703057,
+      "velocity": 27571.837093564,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Pacific Ocean",
+      "region": "Pacific Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
