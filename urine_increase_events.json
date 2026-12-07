@@ -5509,5 +5509,38 @@
       "country_name": "Brazil",
       "country_topic": "country_BRA"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-07T21:05:11.325187+00:00",
+    "source_time_gmt": "341/21:2:5",
+    "source_time_utc": "2026-12-07T21:02:05+00:00",
+    "telemetry_age_seconds": 186,
+    "sample_gap_seconds": 161,
+    "location_uncertain": false,
+    "previous_urine": 7.0,
+    "current_urine": 9.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": -9.0684957409011,
+      "longitude": -44.452989716235,
+      "timestamp": 1796677325,
+      "requested_timestamp": 1796677325,
+      "requested_time_utc": "2026-12-07T21:02:05+00:00",
+      "position_time_utc": "2026-12-07T21:02:05+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 419.30226785017,
+      "velocity": 27578.008177101,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Brazil",
+      "region": "Country",
+      "country_id": "BRA",
+      "country_name": "Brazil",
+      "country_topic": "country_BRA"
+    }
   }
 ]
