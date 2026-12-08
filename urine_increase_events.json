@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-12-01T10:50:10.855325+00:00",
-    "source_time_gmt": "335/10:50:5",
-    "source_time_utc": "2026-12-01T10:50:05+00:00",
-    "telemetry_age_seconds": 6,
-    "sample_gap_seconds": 1916,
-    "location_uncertain": true,
-    "previous_urine": 48.0,
-    "current_urine": 50.0,
-    "change_amount": 2.0,
-    "iss_location": {
-      "latitude": -28.681640034404,
-      "longitude": -66.026841125371,
-      "timestamp": 1796122205,
-      "requested_timestamp": 1796122205,
-      "requested_time_utc": "2026-12-01T10:50:05+00:00",
-      "position_time_utc": "2026-12-01T10:50:05+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 428.82881433466,
-      "velocity": 27549.698615072,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Argentina",
-      "region": "Country",
-      "country_id": "ARG",
-      "country_name": "Argentina",
-      "country_topic": "country_ARG"
-    }
-  },
-  {
     "captured_at_utc": "2026-12-01T11:10:10.710136+00:00",
     "source_time_gmt": "335/11:6:5",
     "source_time_utc": "2026-12-01T11:06:05+00:00",
