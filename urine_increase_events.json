@@ -5476,5 +5476,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-08T01:05:10.348732+00:00",
+    "source_time_gmt": "342/1:4:23",
+    "source_time_utc": "2026-12-08T01:04:23+00:00",
+    "telemetry_age_seconds": 47,
+    "sample_gap_seconds": 5268,
+    "location_uncertain": true,
+    "previous_urine": 18.0,
+    "current_urine": 19.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": 37.462191595594,
+      "longitude": 103.8607815788,
+      "timestamp": 1796691863,
+      "requested_timestamp": 1796691863,
+      "requested_time_utc": "2026-12-08T01:04:23+00:00",
+      "position_time_utc": "2026-12-08T01:04:23+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 417.48101738125,
+      "velocity": 27601.694621962,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "China",
+      "region": "Country",
+      "country_id": "CHN",
+      "country_name": "China",
+      "country_topic": "country_CHN"
+    }
   }
 ]
