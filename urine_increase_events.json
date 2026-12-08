@@ -5542,5 +5542,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-08T15:40:10.438670+00:00",
+    "source_time_gmt": "342/15:37:57",
+    "source_time_utc": "2026-12-08T15:37:57+00:00",
+    "telemetry_age_seconds": 133,
+    "sample_gap_seconds": 1170,
+    "location_uncertain": true,
+    "previous_urine": 56.0,
+    "current_urine": 60.0,
+    "change_amount": 4.0,
+    "iss_location": {
+      "latitude": -13.916846230079,
+      "longitude": 36.009952603963,
+      "timestamp": 1796744277,
+      "requested_timestamp": 1796744277,
+      "requested_time_utc": "2026-12-08T15:37:57+00:00",
+      "position_time_utc": "2026-12-08T15:37:57+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 420.84777850101,
+      "velocity": 27573.213931795,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Mozambique",
+      "region": "Country",
+      "country_id": "MOZ",
+      "country_name": "Mozambique",
+      "country_topic": "country_MOZ"
+    }
   }
 ]
