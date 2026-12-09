@@ -5476,5 +5476,38 @@
       "country_name": "Kazakhstan",
       "country_topic": "country_KAZ"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-09T07:00:10.375726+00:00",
+    "source_time_gmt": "343/6:56:1",
+    "source_time_utc": "2026-12-09T06:56:01+00:00",
+    "telemetry_age_seconds": 249,
+    "sample_gap_seconds": 868,
+    "location_uncertain": false,
+    "previous_urine": 14.0,
+    "current_urine": 16.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": 17.843502128167,
+      "longitude": 136.77373885079,
+      "timestamp": 1796799361,
+      "requested_timestamp": 1796799361,
+      "requested_time_utc": "2026-12-09T06:56:01+00:00",
+      "position_time_utc": "2026-12-09T06:56:01+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 414.04657120724,
+      "velocity": 27602.46030926,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Pacific Ocean",
+      "region": "Pacific Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
