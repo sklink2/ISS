@@ -5872,5 +5872,38 @@
       "country_name": "Argentina",
       "country_topic": "country_ARG"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-09T22:55:11.102316+00:00",
+    "source_time_gmt": "343/22:54:48",
+    "source_time_utc": "2026-12-09T22:54:48+00:00",
+    "telemetry_age_seconds": 23,
+    "sample_gap_seconds": 438,
+    "location_uncertain": false,
+    "previous_urine": 56.0,
+    "current_urine": 58.0,
+    "change_amount": 2.0,
+    "iss_location": {
+      "latitude": -51.58394007577,
+      "longitude": 4.6783556673021,
+      "timestamp": 1796856888,
+      "requested_timestamp": 1796856888,
+      "requested_time_utc": "2026-12-09T22:54:48+00:00",
+      "position_time_utc": "2026-12-09T22:54:48+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 439.64092412268,
+      "velocity": 27523.137028604,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Atlantic Ocean",
+      "region": "Atlantic Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
