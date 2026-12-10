@@ -5773,5 +5773,38 @@
       "country_name": "Yemen",
       "country_topic": "country_YEM"
     }
+  },
+  {
+    "captured_at_utc": "2026-12-10T12:30:11.156355+00:00",
+    "source_time_gmt": "344/12:30:8",
+    "source_time_utc": "2026-12-10T12:30:08+00:00",
+    "telemetry_age_seconds": 3,
+    "sample_gap_seconds": 311,
+    "location_uncertain": false,
+    "previous_urine": 21.0,
+    "current_urine": 22.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": -12.225826525352,
+      "longitude": 70.430321758512,
+      "timestamp": 1796905808,
+      "requested_timestamp": 1796905808,
+      "requested_time_utc": "2026-12-10T12:30:08+00:00",
+      "position_time_utc": "2026-12-10T12:30:08+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 419.51093813342,
+      "velocity": 27577.833980046,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Indian Ocean",
+      "region": "Indian Ocean",
+      "country_id": "",
+      "country_name": "",
+      "country_topic": ""
+    }
   }
 ]
