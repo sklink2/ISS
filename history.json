@@ -28213,5 +28213,20 @@
     "clean": 73.34,
     "captured_at_utc": "2026-12-10T13:10:11.003762+00:00",
     "telemetry_age_seconds": 1022
+  },
+  {
+    "time": "344/12:53:9",
+    "source_time_gmt": "344/12:53:9",
+    "source_time_utc": "2026-12-10T12:53:09+00:00",
+    "source_times_gmt": {
+      "urine": "344/12:53:9",
+      "waste": "344/13:14:59",
+      "clean": "344/13:14:59"
+    },
+    "urine": 27.0,
+    "waste": 70.13,
+    "clean": 73.35,
+    "captured_at_utc": "2026-12-10T13:15:09.960318+00:00",
+    "telemetry_age_seconds": 1321
   }
 ]
