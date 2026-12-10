@@ -5740,5 +5740,38 @@
       "country_name": "",
       "country_topic": ""
     }
+  },
+  {
+    "captured_at_utc": "2026-12-10T12:20:10.523189+00:00",
+    "source_time_gmt": "344/12:20:8",
+    "source_time_utc": "2026-12-10T12:20:08+00:00",
+    "telemetry_age_seconds": 3,
+    "sample_gap_seconds": 307,
+    "location_uncertain": false,
+    "previous_urine": 21.0,
+    "current_urine": 22.0,
+    "change_amount": 1.0,
+    "iss_location": {
+      "latitude": 18.114127155386,
+      "longitude": 48.223972272217,
+      "timestamp": 1796905208,
+      "requested_timestamp": 1796905208,
+      "requested_time_utc": "2026-12-10T12:20:08+00:00",
+      "position_time_utc": "2026-12-10T12:20:08+00:00",
+      "position_time_difference_seconds": 0,
+      "location_source": "WhereTheISS historical",
+      "used_backup": false,
+      "tle_epoch_utc": null,
+      "tle_age_days": null,
+      "altitude": 413.70227202355,
+      "velocity": 27603.871043713,
+      "visibility": "daylight",
+      "units": "kilometers",
+      "area": "Yemen",
+      "region": "Country",
+      "country_id": "YEM",
+      "country_name": "Yemen",
+      "country_topic": "country_YEM"
+    }
   }
 ]
