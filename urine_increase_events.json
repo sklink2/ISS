@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-12-04T11:50:10.186669+00:00",
-    "source_time_gmt": "338/11:45:10",
-    "source_time_utc": "2026-12-04T11:45:10+00:00",
-    "telemetry_age_seconds": 300,
-    "sample_gap_seconds": 7,
-    "location_uncertain": false,
-    "previous_urine": 54.0,
-    "current_urine": 55.0,
-    "change_amount": 1.0,
-    "iss_location": {
-      "latitude": 2.9359556161125,
-      "longitude": -70.013637105263,
-      "timestamp": 1796384710,
-      "requested_timestamp": 1796384710,
-      "requested_time_utc": "2026-12-04T11:45:10+00:00",
-      "position_time_utc": "2026-12-04T11:45:10+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 418.07372713465,
-      "velocity": 27582.341863172,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Colombia",
-      "region": "Country",
-      "country_id": "COL",
-      "country_name": "Colombia",
-      "country_topic": "country_COL"
-    }
-  },
-  {
     "captured_at_utc": "2026-12-04T13:20:09.686736+00:00",
     "source_time_gmt": "338/13:18:58",
     "source_time_utc": "2026-12-04T13:18:58+00:00",
