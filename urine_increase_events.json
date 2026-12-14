@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-12-07T10:25:10.681083+00:00",
-    "source_time_gmt": "341/10:21:23",
-    "source_time_utc": "2026-12-07T10:21:23+00:00",
-    "telemetry_age_seconds": 228,
-    "sample_gap_seconds": 3753,
-    "location_uncertain": true,
-    "previous_urine": 56.0,
-    "current_urine": 58.0,
-    "change_amount": 2.0,
-    "iss_location": {
-      "latitude": -35.468848192972,
-      "longitude": 145.26846701471,
-      "timestamp": 1796638883,
-      "requested_timestamp": 1796638883,
-      "requested_time_utc": "2026-12-07T10:21:23+00:00",
-      "position_time_utc": "2026-12-07T10:21:23+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 431.24878231453,
-      "velocity": 27544.31622062,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Australia",
-      "region": "Country",
-      "country_id": "AUS",
-      "country_name": "Australia",
-      "country_topic": "country_AUS"
-    }
-  },
-  {
     "captured_at_utc": "2026-12-07T10:30:10.353369+00:00",
     "source_time_gmt": "341/10:28:33",
     "source_time_utc": "2026-12-07T10:28:33+00:00",
