@@ -1,38 +1,5 @@
 [
   {
-    "captured_at_utc": "2026-12-09T06:45:10.788758+00:00",
-    "source_time_gmt": "343/6:41:33",
-    "source_time_utc": "2026-12-09T06:41:33+00:00",
-    "telemetry_age_seconds": 218,
-    "sample_gap_seconds": 1098,
-    "location_uncertain": true,
-    "previous_urine": 11.0,
-    "current_urine": 14.0,
-    "change_amount": 3.0,
-    "iss_location": {
-      "latitude": 50.502425263161,
-      "longitude": 82.347509490326,
-      "timestamp": 1796798493,
-      "requested_timestamp": 1796798493,
-      "requested_time_utc": "2026-12-09T06:41:33+00:00",
-      "position_time_utc": "2026-12-09T06:41:33+00:00",
-      "position_time_difference_seconds": 0,
-      "location_source": "WhereTheISS historical",
-      "used_backup": false,
-      "tle_epoch_utc": null,
-      "tle_age_days": null,
-      "altitude": 418.19551353978,
-      "velocity": 27609.338650359,
-      "visibility": "daylight",
-      "units": "kilometers",
-      "area": "Kazakhstan",
-      "region": "Country",
-      "country_id": "KAZ",
-      "country_name": "Kazakhstan",
-      "country_topic": "country_KAZ"
-    }
-  },
-  {
     "captured_at_utc": "2026-12-09T07:00:10.375726+00:00",
     "source_time_gmt": "343/6:56:1",
     "source_time_utc": "2026-12-09T06:56:01+00:00",
